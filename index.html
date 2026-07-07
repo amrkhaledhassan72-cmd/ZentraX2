@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zentra X1 — المستقبل بين يديك</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-z">Z</span><span class="logo-entra">entra</span>
+        <span class="logo-x1">X1</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#specs">المواصفات</a></li>
+        <li><a href="#gallery">المعرض</a></li>
+        <li><a href="#pricing">الأسعار</a></li>
+      </ul>
+      <a href="#pricing" class="nav-cta">اطلب الآن</a>
+      <button class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home">الرئيسية</a>
+      <a href="#specs">المواصفات</a>
+      <a href="#gallery">المعرض</a>
+      <a href="#pricing">الأسعار</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          إطلاق رسمي 2025
+        </div>
+        <h1 class="hero-title">
+          <span class="title-line">المستقبل</span>
+          <span class="title-line accent">بين يديك</span>
+        </h1>
+        <p class="hero-desc">
+          Zentra X1 — الهاتف الذي يعيد تعريف التقنية بمعالج Snapdragon 8 Gen 3 وكاميرا 200MP لا مثيل لها.
+        </p>
+        <div class="hero-actions">
+          <a href="#pricing" class="btn btn-primary">اكتشف السعر</a>
+          <a href="#specs" class="btn btn-ghost">المواصفات الكاملة</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-val">200<span class="stat-unit">MP</span></span>
+            <span class="stat-lbl">كاميرا</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-val">120<span class="stat-unit">W</span></span>
+            <span class="stat-lbl">شحن سريع</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-val">120<span class="stat-unit">Hz</span></span>
+            <span class="stat-lbl">شاشة AMOLED</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-phone">
+        <!-- Cinematic hero image: person holding premium smartphone -->
+        <div class="hero-img-wrap">
+          <div class="hero-img-glow"></div>
+          <img
+            class="hero-real-img"
+            src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=700&q=85&auto=format&fit=crop"
+            alt="Zentra X1 held in hand"
+            loading="eager"
+            onerror="this.style.display='none'; document.getElementById('heroFallback').style.display='flex';"
+          />
+          <!-- CSS Mockup fallback -->
+          <div class="phone-frame" id="heroFallback" style="display:none;">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="screen-content">
+                <div class="screen-time">9:41</div>
+                <div class="screen-logo">ZX1</div>
+                <div class="screen-bars">
+                  <span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+            <div class="phone-btn-right top"></div>
+            <div class="phone-btn-right mid"></div>
+            <div class="phone-btn-left"></div>
+            <div class="phone-camera-module">
+              <div class="cam cam-big"></div>
+              <div class="cam cam-med"></div>
+              <div class="cam cam-small"></div>
+              <div class="cam-flash"></div>
+            </div>
+          </div>
+          <!-- Floating labels -->
+          <div class="hero-label label-top">
+            <span class="label-dot"></span>
+            <span>كاميرا 200MP Ultra-Vision</span>
+          </div>
+          <div class="hero-label label-mid">
+            <span class="label-dot"></span>
+            <span>Snapdragon 8 Gen 3</span>
+          </div>
+          <div class="hero-label label-bot">
+            <span class="label-dot"></span>
+            <span>شحن 120W فائق</span>
+          </div>
+        </div>
+        <div class="phone-shadow"></div>
+        <div class="floating-badge badge-cam">200MP</div>
+        <div class="floating-badge badge-proc">Gen 3</div>
+        <div class="floating-badge badge-bat">5000mAh</div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>اسحب للأسفل</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== SPECS ===== -->
+  <section class="specs" id="specs">
+    <div class="section-header">
+      <span class="section-tag">المواصفات والخدمات</span>
+      <h2>تقنية لا حدود لها</h2>
+      <p>كل مكوّن مُختار بعناية لتقديم تجربة استثنائية</p>
+    </div>
+    <div class="specs-grid">
+
+      <div class="spec-card" data-delay="0">
+        <div class="spec-icon-wrap">
+          <svg class="spec-icon" viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="32" r="20" stroke="currentColor" stroke-width="2"/>
+            <circle cx="32" cy="32" r="12" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="32" cy="32" r="5" fill="currentColor"/>
+            <path d="M18 10 L22 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M46 10 L42 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <rect x="24" y="6" width="16" height="6" rx="2" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="spec-number">01</div>
+        <h3>الكاميرا</h3>
+        <div class="spec-value">200<span>MP</span></div>
+        <p>Ultra-Vision Camera System — صوّر كل لحظة بدقة سينمائية مذهلة وتفاصيل لا تُصدق حتى في الظلام.</p>
+        <ul class="spec-list">
+          <li>تكبير بصري 10×</li>
+          <li>تصوير ليلي AI</li>
+          <li>فيديو 8K@30fps</li>
+        </ul>
+      </div>
+
+      <div class="spec-card featured" data-delay="150">
+        <div class="spec-icon-wrap">
+          <svg class="spec-icon" viewBox="0 0 64 64" fill="none">
+            <rect x="8" y="20" width="48" height="28" rx="4" stroke="currentColor" stroke-width="2"/>
+            <path d="M20 20V16a12 12 0 0124 0v4" stroke="currentColor" stroke-width="2"/>
+            <path d="M26 34l4-6 4 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="32" cy="38" r="2" fill="currentColor"/>
+            <path d="M16 44h4M44 44h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="spec-number">02</div>
+        <h3>المعالج</h3>
+        <div class="spec-value">Gen<span>3</span></div>
+        <p>Snapdragon 8 Gen 3 — قوة معالجة لا تُضاهى مع ذكاء اصطناعي مدمج لأداء سلس في كل المهام.</p>
+        <ul class="spec-list">
+          <li>AI Engine جيل جديد</li>
+          <li>GPU Adreno 750</li>
+          <li>دعم Wi-Fi 7</li>
+        </ul>
+        <div class="card-featured-badge">الأبرز</div>
+      </div>
+
+      <div class="spec-card" data-delay="300">
+        <div class="spec-icon-wrap">
+          <svg class="spec-icon" viewBox="0 0 64 64" fill="none">
+            <rect x="18" y="12" width="28" height="44" rx="4" stroke="currentColor" stroke-width="2"/>
+            <rect x="22" y="16" width="20" height="28" rx="2" fill="currentColor" fill-opacity="0.15"/>
+            <rect x="22" y="16" width="20" height="28" rx="2" stroke="currentColor" stroke-width="1"/>
+            <path d="M26 52h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M29 10h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M28 24l4-6 4 10-4-2-4 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="spec-number">03</div>
+        <h3>البطارية</h3>
+        <div class="spec-value">5000<span>mAh</span></div>
+        <p>بطارية تدوم طوال اليوم مع شحن فائق السرعة 120W — من 0% إلى 100% في 20 دقيقة فقط.</p>
+        <ul class="spec-list">
+          <li>شحن لاسلكي 50W</li>
+          <li>عكس الشحن 10W</li>
+          <li>يومان كاملان</li>
+        </ul>
+      </div>
+
+      <div class="spec-card" data-delay="450">
+        <div class="spec-icon-wrap">
+          <svg class="spec-icon" viewBox="0 0 64 64" fill="none">
+            <rect x="10" y="14" width="44" height="36" rx="4" stroke="currentColor" stroke-width="2"/>
+            <rect x="14" y="18" width="36" height="28" rx="2" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1"/>
+            <path d="M24 50h16M32 50v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="32" cy="32" r="6" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M22 26l4 4M42 26l-4 4M22 38l4-4M42 38l-4-4" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="spec-number">04</div>
+        <h3>الشاشة</h3>
+        <div class="spec-value">6.7<span>"</span></div>
+        <p>شاشة AMOLED بدقة QHD+ ومعدل تحديث 120Hz لصور نابضة بالحياة وتجربة تمرير سلسة تأخذ الأنفاس.</p>
+        <ul class="spec-list">
+          <li>سطوع 2000 نيت</li>
+          <li>Always-On Display</li>
+          <li>حماية Gorilla Glass</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery" id="gallery">
+    <div class="section-header">
+      <span class="section-tag">المعرض</span>
+      <h2>تصميم يُبهر من كل زاوية</h2>
+      <p>Zentra X1 — استعرضه من كل اتجاه واختر لونك المفضل</p>
+    </div>
+
+    <!-- 3-card carousel -->
+    <div class="carousel-wrapper">
+      <button class="carousel-arrow arrow-prev" id="arrowPrev" aria-label="السابق">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"/>
+        </svg>
+      </button>
+
+      <div class="carousel-viewport" id="carouselViewport">
+        <div class="carousel-track" id="carouselTrack">
+
+          <!-- Card 1 -->
+          <div class="gcard">
+            <div class="gcard-img-wrap">
+              <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=85&auto=format&fit=crop&crop=center" alt="Zentra X1 — الواجهة الأمامية" loading="lazy" onerror="this.closest('.gcard-img-wrap').classList.add('img-err')"/>
+              <div class="gcard-shine"></div>
+            </div>
+            <div class="gcard-body">
+              <span class="gcard-tag">01 — الواجهة الأمامية</span>
+              <h4>شاشة AMOLED 6.7″</h4>
+              <p>120Hz • QHD+ • 2000 نيت</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="gcard">
+            <div class="gcard-img-wrap">
+              <img src="https://images.unsplash.com/photo-1585060544812-6b45742d762f?w=600&q=85&auto=format&fit=crop&crop=center" alt="Zentra X1 في اليد" loading="lazy" onerror="this.closest('.gcard-img-wrap').classList.add('img-err')"/>
+              <div class="gcard-shine"></div>
+            </div>
+            <div class="gcard-body">
+              <span class="gcard-tag">02 — في يدك</span>
+              <h4>تصميم Ergonomic</h4>
+              <p>خفيف • نحيل • مريح للإمساك</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="gcard">
+            <div class="gcard-img-wrap">
+              <img src="https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&q=85&auto=format&fit=crop&crop=center" alt="Zentra X1 — الكاميرا الخلفية" loading="lazy" onerror="this.closest('.gcard-img-wrap').classList.add('img-err')"/>
+              <div class="gcard-shine"></div>
+            </div>
+            <div class="gcard-body">
+              <span class="gcard-tag">03 — الكاميرا الخلفية</span>
+              <h4>200MP Ultra-Vision</h4>
+              <p>تكبير 10× • فيديو 8K • تصوير ليلي AI</p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="gcard">
+            <div class="gcard-img-wrap">
+              <img src="https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?w=600&q=85&auto=format&fit=crop&crop=center" alt="Zentra X1 — شاشة مضيئة" loading="lazy" onerror="this.closest('.gcard-img-wrap').classList.add('img-err')"/>
+              <div class="gcard-shine"></div>
+            </div>
+            <div class="gcard-body">
+              <span class="gcard-tag">04 — الشاشة المضيئة</span>
+              <h4>ألوان نابضة بالحياة</h4>
+              <p>sRGB 100% • HDR10+ • Always-On</p>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="gcard">
+            <div class="gcard-img-wrap">
+              <img src="https://images.unsplash.com/photo-1567581935884-3349723552ca?w=600&q=85&auto=format&fit=crop&crop=center" alt="Zentra X1 — زاوية جانبية" loading="lazy" onerror="this.closest('.gcard-img-wrap').classList.add('img-err')"/>
+              <div class="gcard-shine"></div>
+            </div>
+            <div class="gcard-body">
+              <span class="gcard-tag">05 — الجانب النحيل</span>
+              <h4>سُمك 7.2mm فقط</h4>
+              <p>هيكل تيتانيوم • حواف مصقولة</p>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="gcard">
+            <div class="gcard-img-wrap">
+              <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=600&q=85&auto=format&fit=crop&crop=center" alt="Zentra X1 — تجربة يومية" loading="lazy" onerror="this.closest('.gcard-img-wrap').classList.add('img-err')"/>
+              <div class="gcard-shine"></div>
+            </div>
+            <div class="gcard-body">
+              <span class="gcard-tag">06 — تجربتك اليومية</span>
+              <h4>يرافقك في كل لحظة</h4>
+              <p>بطارية يومين • شحن 120W • IP68</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <button class="carousel-arrow arrow-next" id="arrowNext" aria-label="التالي">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Progress indicator -->
+    <div class="carousel-progress">
+      <div class="cprog-dots" id="cprogDots"></div>
+      <span class="cprog-counter" id="cprogCounter">1 / 2</span>
+    </div>
+
+    <!-- Color picker -->
+    <div class="color-picker-section">
+      <div class="cps-header">
+        <span class="section-tag">الألوان المتاحة</span>
+        <h3>اختر لونك</h3>
+      </div>
+      <div class="cps-grid">
+        <button class="cps-btn active" data-color="midnight" style="--c:#0a0a14">
+          <span class="cps-swatch"></span>
+          <span class="cps-label">Midnight Black</span>
+          <span class="cps-check">✓</span>
+        </button>
+        <button class="cps-btn" data-color="titanium" style="--c:#8a8d91">
+          <span class="cps-swatch"></span>
+          <span class="cps-label">Titanium Silver</span>
+          <span class="cps-check">✓</span>
+        </button>
+        <button class="cps-btn" data-color="aurora" style="--c:#1a6b4a">
+          <span class="cps-swatch"></span>
+          <span class="cps-label">Aurora Green</span>
+          <span class="cps-check">✓</span>
+        </button>
+        <button class="cps-btn" data-color="cosmic" style="--c:#2a1458">
+          <span class="cps-swatch"></span>
+          <span class="cps-label">Cosmic Purple</span>
+          <span class="cps-check">✓</span>
+        </button>
+      </div>
+      <div class="cps-mockup-row">
+        <div class="cps-phone" id="cpsPhone">
+          <div class="cpf" id="cpf">
+            <div class="cpf-notch"></div>
+            <div class="cpf-screen">
+              <div class="cpf-wp" id="cpfWp"></div>
+              <span class="cpf-time">9:41</span>
+            </div>
+            <div class="cpf-cam">
+              <div class="cpf-c big"></div>
+              <div class="cpf-c med"></div>
+              <div class="cpf-c sm"></div>
+            </div>
+            <div class="cpf-br t"></div>
+            <div class="cpf-br m"></div>
+            <div class="cpf-bl"></div>
+          </div>
+          <div class="cpf-glow" id="cpfGlow"></div>
+        </div>
+        <div class="cps-info">
+          <h4 id="cpsColorName">Midnight Black</h4>
+          <p id="cpsColorDesc">الأناقة في أبهى صورها — لون يجسد القوة والتطور بكل تفصيلة.</p>
+          <div class="cps-chip" id="cpsChip"></div>
+          <a href="#pricing" class="btn btn-primary" style="margin-top:1.5rem;display:inline-flex;">اطلب بهذا اللون</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing" id="pricing">
+    <div class="section-header light">
+      <span class="section-tag">الأسعار</span>
+      <h2>استثمر في الأفضل</h2>
+      <p>اختر الإصدار الذي يناسب احتياجاتك</p>
+    </div>
+    <div class="pricing-grid">
+
+      <div class="price-card">
+        <div class="price-tier">Standard</div>
+        <div class="price-amount">$<span>899</span></div>
+        <div class="price-storage">128GB / 8GB RAM</div>
+        <ul class="price-features">
+          <li><span class="check">✓</span> معالج Snapdragon 8 Gen 3</li>
+          <li><span class="check">✓</span> كاميرا 200MP</li>
+          <li><span class="check">✓</span> بطارية 5000mAh</li>
+          <li><span class="check">✓</span> شحن 120W</li>
+          <li><span class="mute">–</span> ذاكرة UFS 4.0</li>
+          <li><span class="mute">–</span> ضمان ممتد 3 سنوات</li>
+        </ul>
+        <a href="#" class="btn btn-outline">اطلب الآن</a>
+      </div>
+
+      <div class="price-card featured">
+        <div class="price-popular">الأكثر مبيعاً</div>
+        <div class="price-tier">Pro</div>
+        <div class="price-amount">$<span>1099</span></div>
+        <div class="price-storage">256GB / 12GB RAM</div>
+        <ul class="price-features">
+          <li><span class="check">✓</span> معالج Snapdragon 8 Gen 3</li>
+          <li><span class="check">✓</span> كاميرا 200MP</li>
+          <li><span class="check">✓</span> بطارية 5000mAh</li>
+          <li><span class="check">✓</span> شحن 120W</li>
+          <li><span class="check">✓</span> ذاكرة UFS 4.0</li>
+          <li><span class="mute">–</span> ضمان ممتد 3 سنوات</li>
+        </ul>
+        <a href="#" class="btn btn-primary">اطلب الآن</a>
+      </div>
+
+      <div class="price-card ultimate">
+        <div class="price-tier">Ultimate</div>
+        <div class="price-amount">$<span>1299</span></div>
+        <div class="price-storage">512GB / 16GB RAM</div>
+        <ul class="price-features">
+          <li><span class="check">✓</span> معالج Snapdragon 8 Gen 3</li>
+          <li><span class="check">✓</span> كاميرا 200MP</li>
+          <li><span class="check">✓</span> بطارية 5000mAh</li>
+          <li><span class="check">✓</span> شحن 120W</li>
+          <li><span class="check">✓</span> ذاكرة UFS 4.0</li>
+          <li><span class="check">✓</span> ضمان ممتد 3 سنوات</li>
+        </ul>
+        <a href="#" class="btn btn-outline">اطلب الآن</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-z">Z</span><span class="logo-entra">entra</span><span class="logo-x1">X1</span>
+      </div>
+      <p class="footer-tagline">المستقبل بين يديك</p>
+      <div class="footer-links">
+        <a href="#">سياسة الخصوصية</a>
+        <a href="#">الشروط والأحكام</a>
+        <a href="#">تواصل معنا</a>
+      </div>
+      <p class="footer-copy">© 2025 Zentra Technologies. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
